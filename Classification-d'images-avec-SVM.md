@@ -1,4 +1,3 @@
-# Classification d'images avec SVM
 
 L'objectif de cette première partie est de bien prendre en main OpenPose en réalisant une classification d'image du langage des signes avec un SVM.
 
