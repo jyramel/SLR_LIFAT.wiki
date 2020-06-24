@@ -10,7 +10,7 @@ OpenPose est un système de détection des points clés du corps humain basé su
 
 OpenPose est capable de détecter les keypoints du visage, des mains et du corps. Par défaut seul le corps est détecté, il faut entrer certains paramètres pour que ce dernier détecte les autres régions qui nous intéressent. Pour optimiser le model, il existe de nombreux [paramètres qui sont documentés ici](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/demo_overview.md).
 
-OpenPose retourne un squelette humain formé de keypoints. Le graph formé est défini par l'indexation des keypoints. En effet chaque keypoint possède un index qui correspond à une zone du corps humain spécifique. Les mains sont formées de 21 keypoints numérotés de 0 à 20, le corps de 18 keypoints et le visage de 70 points. On peut voir si dessous comment chaque point est associé à sa zone géographique.
+OpenPose retourne un squelette humain formé de keypoints. Le graph formé est défini par l'indexation des keypoints. En effet chaque keypoint possède un index qui correspond à une zone du corps humain spécifique. Les mains sont formées de 21 keypoints numérotés de 0 à 20, le corps de 25 keypoints et le visage de 70 points. On peut voir si dessous comment chaque point est associé à sa zone géographique.
 
 <p align="center">
     <img src="https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/media/keypoints_pose_25.png", width="240">
