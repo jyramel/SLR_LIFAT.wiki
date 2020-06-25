@@ -26,4 +26,8 @@ OpenPose dispose d'une API Python afin de pouvoir développer des applications e
 
 # Conditions d'utilisations :
 
-OpenPose a été testé sur plusieurs datasets comme on peut le voir sur [paperwithcode](https://paperswithcode.com/sota/multi-person-pose-estimation-on-mpii-multi). Néanmoins dans l'optique de définir des conditions d'utilisations, des tests dans diverses conditions ont été réalisé (orientation de la lumière, distance de la caméra, luminosité, etc...). Les résultats sont [disponibles ici](https://github.com/NthnMgns/SLR_LIFAT/blob/master/Compte-Rendu/Semaine5.pptx). 
+OpenPose a été testé sur plusieurs datasets comme on peut le voir sur [paperwithcode](https://paperswithcode.com/sota/multi-person-pose-estimation-on-mpii-multi). Néanmoins dans l'optique de définir des conditions d'utilisations, des tests dans diverses conditions ont été réalisé (orientation de la lumière, distance de la caméra, luminosité, etc...). Les résultats sont [disponibles ici](https://github.com/NthnMgns/SLR_LIFAT/blob/master/Compte-Rendu/Semaine5.pptx). Il y est conseillé d'être dans un endroit bien éclairé, de ne pas être en contre-jour, avec une caméra de bonne qualité (1920x1080 donne de bons résultats) et d'être situé entre 1 et 6 mètres de la caméra.
+
+# Démo
+
+Une démo est [disponible ici](https://github.com/NthnMgns/SLR_LIFAT/blob/master/JupyterNotebook/openpose_demo.ipynb). L'utilisateur a juste à renseigner le chemin d'accès à l'image qu'il souhaite traiter.
