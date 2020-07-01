@@ -1,4 +1,4 @@
-# Les GCN
+# Les GCNs
 
 GCN est l'abréviation de Graph Convolutional Network. Il s'agit d'un type de réseaux applicable aux graphs. On définit une convolution entre les noeuds des graphs d'une manière analogue aux CNN avec les images. L'article majeur est celui de [Kipf and Welling 2017](https://arxiv.org/abs/1609.02907).
 
