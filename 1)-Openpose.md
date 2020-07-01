@@ -31,3 +31,7 @@ OpenPose a été testé sur plusieurs datasets comme on peut le voir sur [paperw
 # Démo
 
 Une démo est [disponible ici](https://github.com/NthnMgns/SLR_LIFAT/blob/master/JupyterNotebook/openpose_demo.ipynb). L'utilisateur a juste à renseigner le chemin d'accès à l'image qu'il souhaite traiter.
+
+# JSON
+
+Pour transformer un ensemble d'images en fichiers JSON de keypoints vous pouvez utiliser la fonction [opImages_2_JSON](https://github.com/NthnMgns/SLR_LIFAT/blob/master/Python/myOpenpose.py).
