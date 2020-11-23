@@ -4,7 +4,7 @@ GCN est l'abréviation de Graph Convolutional Network. Il s'agit d'un type de r�
 
 Un cours de Polytech Tours à ce sujet est [disponible ici](http://romain.raveaux.free.fr/document/graph%20neural%20networks%20romain%20raveaux.pdf) ainsi qu'un [TD ici](http://romain.raveaux.free.fr/document/TP%20DI%20Graph%20Letter%20Classification%20Student-Correction.html).
 
-Pour aller plus loin dans les GCNs, on trouve sur [cette page Github](https://github.com/thunlp/GNNPapers) un article synthétisant les nombreux types de GCNs qu'il existe.
+Pour aller plus loin dans les GCNs, on trouve sur [cette page](https://towardsdatascience.com/benchmarking-graph-neural-networks-d644e0bf54d5) un article synthétisant les nombreux types de GCNs qui existent.
 
 # Expérimentation 
 
